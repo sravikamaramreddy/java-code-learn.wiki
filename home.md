@@ -1,7 +1,7 @@
 # Welcome to the java-code-learn wiki!
 
 
-[data stucture](/datatypes)
+[data stucture](sravikamaramreddy/java-code-learn/wiki/data-types)
 
 
 
